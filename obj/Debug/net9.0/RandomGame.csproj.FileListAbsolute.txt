@@ -1,0 +1,14 @@
+C:\RandomGame\bin\Debug\net9.0\RandomGame.exe
+C:\RandomGame\bin\Debug\net9.0\RandomGame.deps.json
+C:\RandomGame\bin\Debug\net9.0\RandomGame.runtimeconfig.json
+C:\RandomGame\bin\Debug\net9.0\RandomGame.dll
+C:\RandomGame\bin\Debug\net9.0\RandomGame.pdb
+C:\RandomGame\obj\Debug\net9.0\RandomGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\RandomGame\obj\Debug\net9.0\RandomGame.AssemblyInfoInputs.cache
+C:\RandomGame\obj\Debug\net9.0\RandomGame.AssemblyInfo.cs
+C:\RandomGame\obj\Debug\net9.0\RandomGame.csproj.CoreCompileInputs.cache
+C:\RandomGame\obj\Debug\net9.0\RandomGame.dll
+C:\RandomGame\obj\Debug\net9.0\refint\RandomGame.dll
+C:\RandomGame\obj\Debug\net9.0\RandomGame.pdb
+C:\RandomGame\obj\Debug\net9.0\RandomGame.genruntimeconfig.cache
+C:\RandomGame\obj\Debug\net9.0\ref\RandomGame.dll
