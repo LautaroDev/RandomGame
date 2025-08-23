@@ -12,3 +12,4 @@ C:\RandomGame\obj\Debug\net9.0\refint\RandomGame.dll
 C:\RandomGame\obj\Debug\net9.0\RandomGame.pdb
 C:\RandomGame\obj\Debug\net9.0\RandomGame.genruntimeconfig.cache
 C:\RandomGame\obj\Debug\net9.0\ref\RandomGame.dll
+C:\RandomGame\obj\Debug\net9.0\RandomGame.sourcelink.json
